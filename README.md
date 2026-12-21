@@ -1,10 +1,10 @@
-## Hi, I'm darkrai7x 👋
+## Hi, I'm darkrai7x
 
 I make games and 3D stuff. Lately that's Minecraft mods: gameplay mechanics that are fun to play and fun to watch on camera.
 
 **Tools I use:** Java · Minecraft Forge · Unity · Three.js / WebGL · Blender
 
-### 🎮 Featured projects
+### Featured projects
 
 | Project | What it is |
 | --- | --- |
@@ -14,6 +14,6 @@ I make games and 3D stuff. Lately that's Minecraft mods: gameplay mechanics that
 
 All three run on Minecraft Java 1.20.1 with Forge. Source is in **[minecraft-forge-mods](https://github.com/darkrai7x/minecraft-forge-mods)**.
 
-### 🔧 Right now
+### Right now
 
 Learning more about Forge networking and rendering, and working on the next prototype.
