@@ -15,4 +15,4 @@ I'm also a full-stack developer focused on 3D for the web with Three.js, WebGL a
 </p>
 
 ### Find me
-[Portfolio](https://darkmodsportflio.netlify.app) · [Email](mailto:darkrai7x7@gmail.com)
+[Portfolio](https://darkrai7x.github.io) · [Email](mailto:darkrai7x7@gmail.com)
