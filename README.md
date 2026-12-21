@@ -6,12 +6,12 @@ I'm also a full-stack developer focused on 3D for the web with Three.js, WebGL a
 
 ### Modding
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,gradle,blender,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,gradle,blender,unity,git&theme=dark" />
 </p>
 
 ### Web, 3D & games
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,threejs,figma,unity,unreal,py,c&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,threejs,figma,py,c&theme=dark" />
 </p>
 
 ### Find me
