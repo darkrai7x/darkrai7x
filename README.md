@@ -11,8 +11,15 @@ I'm also a full-stack developer focused on 3D for the web with Three.js, WebGL a
 
 ### Web, 3D & games
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,threejs,unity&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,threejs,figma,unity,unreal&theme=dark" />
 </p>
+
+### Code & AI
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,py,pytorch&theme=dark" />
+</p>
+
+Also NumPy, OpenGL and NVIDIA.
 
 ### Find me
 [Portfolio](https://darkmodsportflio.netlify.app) · [Email](mailto:darkrai7x7@gmail.com)
